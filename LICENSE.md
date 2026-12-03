@@ -37,4 +37,4 @@ The ELv2 license on the Server and Runtime prevents cloud providers from offerin
 
 ## Questions?
 
-If you're unsure whether your use case is permitted, feel free to [open a discussion](https://github.com/orgs/muxi-ai/discussions) or contact us at [licensing@muxi.org](mailto:licensing@muxi.org).
+If you're unsure whether your use case is permitted, feel free to [open a discussion](https://github.com/orgs/muxi-ai/discussions) or contact us at [muxi@varops.com](mailto:muxi@varops.com).

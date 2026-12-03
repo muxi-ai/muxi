@@ -50,4 +50,4 @@ Or set `telemetry: true` in your config file.
 
 ---
 
-Questions? Open an issue on [GitHub](https://github.com/muxi-ai/muxi) or email privacy@muxi.org.
+Questions? Open an issue on [GitHub](https://github.com/muxi-ai/muxi) or email muxi@varops.com.

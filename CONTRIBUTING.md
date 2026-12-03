@@ -168,7 +168,7 @@ test: add integration tests for chat endpoint
 
 Found a vulnerability? **Do not open a public issue.**
 
-Email [security@muxi.org](mailto:security@muxi.org) instead.
+Email [muxi@varops.com](mailto:muxi@varops.com) instead.
 
 
 ## Getting Help
