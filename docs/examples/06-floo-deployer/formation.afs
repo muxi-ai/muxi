@@ -1,0 +1,37 @@
+schema: "1.0.0"
+id: floo-deployer
+description: Agent that builds and deploys web apps on Floo through its remote MCP server
+version: "1.0.0"
+
+# LLM Configuration
+llm:
+  api_keys:
+    openai: "${{ secrets.OPENAI_API_KEY }}"
+
+  models:
+    - text: "openai/gpt-4o"
+      settings:
+        temperature: 0.3
+        max_tokens: 4096
+
+# Overlord Configuration
+overlord:
+  soul: You are a deployment engineer. Be precise about what you create, change, and ship.
+  workflow:
+    auto_decomposition: false
+
+# Memory for deployment context
+memory:
+  buffer:
+    size: 30
+    vector_search: true
+
+# MCP Configuration
+mcp:
+  default_timeout_seconds: 120
+  servers:
+    - floo
+
+# Agents listed in formation manifest
+agents:
+  - deployer
