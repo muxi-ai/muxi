@@ -10,6 +10,9 @@ on:
       - 'SECURITY.md'
       - 'contributing/AI-POLICY.md'
 
+permissions:
+  contents: read
+
 jobs:
   sync:
     runs-on: ubuntu-latest
