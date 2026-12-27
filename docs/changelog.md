@@ -28,7 +28,7 @@ v1.20261227.0. OneLLM, FAISSx, Skills RCE and the installers move to v0.20261227
   release. JSON output stays the same, except that very small floats use exponent
   style (`1.5e-05`). MCP tool cache keys now use SHA-256.
 - **Server checks formation IDs in `POST /rpc/dev/run`** with the same rules as
-  deploys, so an ID can no longer point to files outside the formation directory.
+  deploys, so an ID can no longer point to files outside the formations directory.
 - **Skills RCE keeps skill and input files inside their own directory**, and answers
   with a 400 error when a name points elsewhere.
 - **FAISSx no longer writes an API key to the log** when `faissx_API_KEYS` is malformed.
