@@ -11,6 +11,32 @@
 > - [OneLLM Releases](https://github.com/muxi-ai/onellm/releases)
 > - [FAISSx Releases](https://github.com/muxi-ai/faissx/releases)
 
+## December 2026
+
+A security release across the stack. Runtime, Server, CLI and the SDKs move to
+v1.20261227.0. OneLLM, FAISSx, Skills RCE and the installers move to v0.20261227.0.
+
+### Security
+
+- **Runtime no longer uses `orjson`**, which has unpatched vulnerabilities in every
+  release. JSON output stays the same, except that very small floats use exponent
+  style (`1.5e-05`). MCP tool cache keys now use SHA-256.
+- **Server checks formation IDs in `POST /rpc/dev/run`** with the same rules as
+  deploys, so an ID can no longer point to files outside the formation directory.
+- **Skills RCE keeps skill and input files inside their own directory**, and answers
+  with a 400 error when a name points elsewhere.
+- **FAISSx no longer writes an API key to the log** when `faissx_API_KEYS` is malformed.
+- Server and CLI binaries are built with the latest Go 1.26 patch release, and
+  vulnerable dependencies are updated in every component.
+
+### Also new
+
+- **OneLLM adds Cerebras and Tinker (Thinking Machines) as providers.**
+- **FAISSx is faster**: it no longer adds about 100 ms to every server operation, and
+  saving an index to disk no longer blocks requests.
+- **Trigger frontmatter accepts an `icon` key** for formation editors.
+- **The SDKs are licensed under Apache 2.0.** The packages declared MIT by mistake.
+
 ## August 2026
 
 August teaches the runtime to fail honestly. A turn that cannot succeed now says so,
