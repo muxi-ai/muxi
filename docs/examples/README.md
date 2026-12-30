@@ -142,6 +142,33 @@ muxi secrets setup
 muxi up
 ```
 
+---
+
+### [06. Floo Deployer](06-floo-deployer/)
+**Difficulty:** Advanced | **Time:** 10 minutes
+
+Agent that builds and runs production web apps on Floo through its remote MCP server.
+
+**Features:**
+- ✅ Remote MCP, nothing to install locally
+- ✅ Hosting, Postgres, auth, scheduled jobs, and storage
+- ✅ Bearer auth from MUXI secrets
+
+**Perfect for:**
+- Shipping internal tools from a chat request
+- Prototypes that need a real database and a live URL
+- Automating deploys and app operations
+
+**Requirements:**
+- Floo API key
+
+```bash
+cp -r examples/06-floo-deployer my-deployer
+cd my-deployer
+muxi secrets setup
+muxi up
+```
+
 
 ## Example Comparison
 
@@ -152,6 +179,7 @@ muxi up
 | Research Assistant | 1 | 2 | ✅ | ❌ | ⭐⭐ |
 | Code Reviewer | 1 | 1 | ✅ | ❌ | ⭐⭐⭐ |
 | Multi-Agent Team | 3 | 2 | ✅ | ❌ | ⭐⭐⭐ |
+| Floo Deployer | 1 | 1 | ✅ | ❌ | ⭐⭐⭐ |
 
 ## Learning Path
 
@@ -162,6 +190,7 @@ muxi up
 3. **Add Tools:** Research Assistant → Give agents capabilities
 4. **Integration:** Code Reviewer → External systems (GitHub)
 5. **Advanced:** Multi-Agent Team → Orchestration and workflows
+6. **Deploy:** Floo Deployer → Ship apps to production (Floo)
 
 ## Testing Examples
 

@@ -1,0 +1,9 @@
+schema: "1.0.0"
+id: floo
+description: "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP"
+type: http
+endpoint: "https://api.getfloo.com/mcp"
+timeout_seconds: 120
+auth:
+  type: bearer
+token: "${{ secrets.FLOO_KEY }}"
