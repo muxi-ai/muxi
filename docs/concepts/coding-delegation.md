@@ -22,7 +22,7 @@ constructed and no tool is registered.
 ```yaml
 coding:
   client: droid                 # a bundled adapter template
-  model: claude-sonnet-4-5      # opaque; per-call override allowed
+  model: claude-sonnet-5-6      # opaque; per-call override allowed
   workdirs:
     - ./workspaces               # each job runs in <root>/<user_id>/<request_id>
   cleanup: delete                # delete (default, TTL sweep for strays) | keep

@@ -211,9 +211,9 @@ Update `formation.afs`:
 ```yaml
 llm:
   models:
-    - text: "openai/gpt-4-turbo"  # Faster, cheaper
+    - text: "openai/gpt-5.4-mini"  # Faster, cheaper
     # or
-    - text: "openai/gpt-4o"       # Best reasoning
+    - text: "openai/gpt-5.4"       # Best reasoning
 ```
 
 ## Deploy to Production

@@ -77,7 +77,7 @@ llm:
     max_tokens: 4096
     timeout_seconds: 30
     max_retries: 3
-    fallback_model: "anthropic/claude-3.5-sonnet"
+    fallback_model: "anthropic/claude-sonnet-4-6"
     caching:
       enabled: true
       max_entries: 10000
@@ -86,12 +86,12 @@ llm:
       ttl: 86400                    # 24 hours
 
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
       api_key: "${{ secrets.CUSTOM_KEY }}"   # Optional per-model override
       settings:                              # Optional per-capability override
         temperature: 0.7
         max_tokens: 4096
-    - vision: "openai/gpt-4o"
+    - vision: "openai/gpt-5.4"
       settings:
         max_tokens: 1500
         image:
@@ -105,27 +105,27 @@ llm:
       settings:
         max_size_mb: 10
         language: "auto"
-    - video: "google/gemini-pro-vision"
+    - video: "google/gemini-3.6-flash"
       settings:
         max_size_mb: 100
         max_duration_seconds: 300
-    - documents: "openai/gpt-4o"
+    - documents: "openai/gpt-5.4"
       settings:
         max_size_mb: 20
         extraction:
           chunk_size: 1000
           overlap: 100
           strategy: "adaptive"
-    - streaming: "openai/gpt-4o-mini"
+    - streaming: "openai/gpt-5.4-mini"
 ```
 
 #### Supported Providers
 
 | Provider | Format | Example |
 |----------|--------|---------|
-| OpenAI | `openai/{model}` | `openai/gpt-4o` |
-| Anthropic | `anthropic/{model}` | `anthropic/claude-sonnet-4-20250514` |
-| Google | `google/{model}` | `google/gemini-pro` |
+| OpenAI | `openai/{model}` | `openai/gpt-5.4` |
+| Anthropic | `anthropic/{model}` | `anthropic/claude-sonnet-4-6` |
+| Google | `google/{model}` | `google/gemini-3.6-flash` |
 | Ollama | `ollama/{model}` | `ollama/llama3` |
 | LlamaCpp | `llama_cpp/{model}` | `llama_cpp/phi-3-mini-4k-instruct` |
 
@@ -153,7 +153,7 @@ overlord:
   llm:
     max_extraction_tokens: 500
     base:
-      model: "openai/gpt-4o-mini"
+      model: "openai/gpt-5.4-mini"
       api_key: "${{ secrets.OVERLORD_LLM_API_KEY }}"
       settings:
         temperature: 0.2
@@ -448,7 +448,7 @@ specialization:
   keywords: ["research", "search", "find", "investigate"]
 
 llm_models:                         # Override formation LLM (highest priority)
-  - text: "anthropic/claude-sonnet-4-20250514"
+  - text: "anthropic/claude-sonnet-4-6"
     api_key: "${{ secrets.CUSTOM_KEY }}"
     settings:
       temperature: 0.3

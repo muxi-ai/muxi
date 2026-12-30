@@ -16,6 +16,6 @@ system_message: |
 
 # Override model settings for research tasks
 llm_models:
-  - text: "openai/gpt-4o-mini"
+  - text: "openai/gpt-5.4-mini"
     settings:
       temperature: 0.5

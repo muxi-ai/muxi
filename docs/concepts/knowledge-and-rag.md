@@ -55,7 +55,7 @@ Office documents convert with [anydoc](https://pypi.org/project/firecrawl-anydoc
 > Formats only anydoc can read - legacy `.doc`/`.ppt`, the macro-enabled variants, `.xlsb`, OpenDocument, and RTF - have no fallback engine. If anydoc cannot parse one, the file is quarantined as `parser_error` and skipped. Formats both engines understand (`.docx`, `.pptx`, `.xlsx`, `.xls`, `.csv`, `.epub`) fall back to MarkItDown for that file only.
 
 > [!TIP]
-> MUXI handles images natively. Vision models (GPT-4V, Claude, Gemini) can analyze screenshots, diagrams, charts, and photos in your knowledge base.
+> MUXI handles images natively. Vision models (GPT-5.4, Claude, Gemini) can analyze screenshots, diagrams, charts, and photos in your knowledge base.
 
 ### Source rules & validation
 

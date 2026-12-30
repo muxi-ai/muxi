@@ -170,7 +170,7 @@ description: Helps customers with product support and refunds
 
 llm:
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
 

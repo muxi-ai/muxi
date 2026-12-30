@@ -483,7 +483,7 @@ muxi remote start my-formation
 {
   "error": {
     "type": "rate_limit_error",
-    "message": "Rate limit reached for gpt-4 in organization org-..."
+    "message": "Rate limit reached for gpt-5.4 in organization org-..."
   }
 }
 ```
@@ -502,7 +502,7 @@ overlord:
 # Or use cheaper model
 llm:
   models:
-    - text: "openai/gpt-4o-mini"  # Less expensive
+    - text: "openai/gpt-5.4-mini"  # Less expensive
 ```
 
 ---

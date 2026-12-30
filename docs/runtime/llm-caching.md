@@ -15,7 +15,7 @@ Configure caching under `llm.settings.caching` in `formation.afs`:
 ```yaml
 llm:
   models:
-    - text: openai/gpt-4o-mini
+    - text: openai/gpt-5.4-mini
   settings:
     caching:
       enabled: true
@@ -42,7 +42,7 @@ Disable caching explicitly when responses must always be regenerated:
 ```yaml
 llm:
   models:
-    - text: openai/gpt-4o-mini
+    - text: openai/gpt-5.4-mini
   settings:
     caching:
       enabled: false

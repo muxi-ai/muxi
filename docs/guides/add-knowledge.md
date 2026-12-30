@@ -106,7 +106,7 @@ Conversion runs in a sandboxed subprocess with resource limits and a wall-clock 
 | **Images** | `.jpg`, `.png`, `.gif` | OCR + vision model analysis |
 
 > [!TIP]
-> Vision models (GPT-4V, Claude, Gemini) can analyze screenshots, diagrams, and charts in your knowledge base.
+> Vision models (GPT-5.4, Claude, Gemini) can analyze screenshots, diagrams, and charts in your knowledge base.
 
 ## Agent-Specific Knowledge
 

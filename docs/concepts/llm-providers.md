@@ -46,7 +46,7 @@ system_message: |
   Your job is to gather accurate information...
 
 llm_models:
-  - text: "openai/gpt-4.1"
+  - text: "openai/gpt-5.4"
 ```
 
 ```yaml
@@ -61,7 +61,7 @@ system_message: |
   Your job is to create clear, engaging content...
 
 llm_models:
-  - text: "anthropic/claude-3.5-sonnet"
+  - text: "anthropic/claude-sonnet-4-6"
 ```
 
 ```yaml
@@ -105,10 +105,10 @@ errors both at its definition and at every usage site.
 # formation.yaml
 llm:
   models:
-    - text: "openai/gpt-4o-mini"
+    - text: "openai/gpt-5.4-mini"
   aliases:
-    fast: "openai/gpt-4o-mini"
-    premium: "anthropic/claude-opus-4.5"
+    fast: "openai/gpt-5.4-mini"
+    premium: "anthropic/claude-opus-4-6"
 ```
 
 ```markdown

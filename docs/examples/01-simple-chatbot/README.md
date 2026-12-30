@@ -9,7 +9,7 @@
 ## What It Does
 
 - Responds to chat messages
-- Uses GPT-4
+- Uses GPT-5.4
 - No memory (stateless)
 - No tools
 - Perfect for testing MUXI basics
@@ -66,7 +66,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 # Agent listed in formation manifest
 agents:
