@@ -108,7 +108,7 @@ llm:
     - text: "openai/gpt-4o"
     - vision: "openai/gpt-4o"
     - embedding: "openai/text-embedding-3-small"
-    - audio: "openai/whisper-1"
+    - audio: "openai/gpt-transcribe"
 ```
 
 #### LLM Settings

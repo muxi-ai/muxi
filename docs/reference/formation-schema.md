@@ -89,7 +89,7 @@ llm:
 | `text` | Text generation | `openai/gpt-4o` |
 | `embedding` | Vector embeddings | `openai/text-embedding-3-large` or `local/nomic-ai/nomic-embed-text-v1.5` |
 | `vision` | Image analysis | `openai/gpt-4o` |
-| `audio` | Transcription | `openai/whisper-1` |
+| `audio` | Transcription | `openai/gpt-transcribe` |
 | `video` | Video analysis | `google/gemini-pro-vision` |
 | `documents` | Document processing | `openai/gpt-4o` |
 | `streaming` | Progress updates | `openai/gpt-4o-mini` |

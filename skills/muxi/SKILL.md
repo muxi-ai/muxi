@@ -226,7 +226,7 @@ llm:
     - text: "openai/gpt-4o"          # Text generation
     - embedding: "openai/text-embedding-3-large"  # Vector embeddings
     - vision: "openai/gpt-4o"        # Image understanding
-    - audio: "openai/whisper-1"       # Speech-to-text
+    - audio: "openai/gpt-transcribe"  # Speech-to-text
     - streaming: "openai/gpt-4o-mini" # Fast streaming
 ```
 

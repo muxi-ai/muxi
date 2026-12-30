@@ -101,7 +101,7 @@ llm:
             max_width: 1024
             max_height: 1024
     - embedding: "openai/text-embedding-3-large"
-    - audio: "openai/whisper-1"
+    - audio: "openai/gpt-transcribe"
       settings:
         max_size_mb: 10
         language: "auto"
