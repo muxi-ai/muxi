@@ -24,7 +24,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 agents:
   - assistant
@@ -75,9 +75,9 @@ llm:
     timeout_seconds: 30
 
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-large"
-    - vision: "openai/gpt-4o"
+    - vision: "openai/gpt-5.4"
       settings:
         max_tokens: 1500
 ```
@@ -86,21 +86,21 @@ llm:
 
 | Capability | Purpose | Example |
 |------------|---------|---------|
-| `text` | Text generation | `openai/gpt-4o` |
+| `text` | Text generation | `openai/gpt-5.4` |
 | `embedding` | Vector embeddings | `openai/text-embedding-3-large` or `local/nomic-ai/nomic-embed-text-v1.5` |
-| `vision` | Image analysis | `openai/gpt-4o` |
-| `audio` | Transcription | `openai/whisper-1` |
-| `video` | Video analysis | `google/gemini-pro-vision` |
-| `documents` | Document processing | `openai/gpt-4o` |
-| `streaming` | Progress updates | `openai/gpt-4o-mini` |
+| `vision` | Image analysis | `openai/gpt-5.4` |
+| `audio` | Transcription | `openai/gpt-transcribe` |
+| `video` | Video analysis | `google/gemini-3.6-flash` |
+| `documents` | Document processing | `openai/gpt-5.4` |
+| `streaming` | Progress updates | `openai/gpt-5.4-mini` |
 
 ### Supported Providers
 
 | Provider | Model Format | Example |
 |----------|--------------|---------|
-| OpenAI | `openai/{model}` | `openai/gpt-4o` |
-| Anthropic | `anthropic/{model}` | `anthropic/claude-sonnet-4-20250514` |
-| Google | `google/{model}` | `google/gemini-pro` |
+| OpenAI | `openai/{model}` | `openai/gpt-5.4` |
+| Anthropic | `anthropic/{model}` | `anthropic/claude-sonnet-4-6` |
+| Google | `google/{model}` | `google/gemini-3.6-flash` |
 | Ollama | `ollama/{model}` | `ollama/llama3` |
 | Local (embeddings) | `local/{hf-repo-id}` or `local/{hf-repo-id}:{revision}` | `local/nomic-ai/nomic-embed-text-v1.5` |
 
@@ -258,7 +258,7 @@ overlord:
     You are a helpful, professional assistant.
 
   llm:
-    model: "openai/gpt-4o-mini"
+    model: "openai/gpt-5.4-mini"
     settings:
       temperature: 0.2
 
@@ -387,7 +387,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-large"
 
 memory:

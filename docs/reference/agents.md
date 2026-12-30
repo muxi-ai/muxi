@@ -52,7 +52,7 @@ knowledge:
       description: Internal documentation
 
 llm_models:
-  - text: "openai/gpt-4o"
+  - text: "openai/gpt-5.4"
     settings:
       temperature: 0.7
 ```
@@ -112,10 +112,10 @@ llm:
     max_tokens: 4096
     timeout_seconds: 60
     max_retries: 3
-    fallback_model: "openai/gpt-4o-mini"
+    fallback_model: "openai/gpt-5.4-mini"
   models:
-    - text: "openai/gpt-4o"
-    - vision: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
+    - vision: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-small"
 ```
 

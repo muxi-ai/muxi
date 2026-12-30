@@ -102,13 +102,13 @@ llm:
     max_tokens: 4096
     timeout_seconds: 60
     max_retries: 3
-    fallback_model: "openai/gpt-4o-mini"
+    fallback_model: "openai/gpt-5.4-mini"
 
   models:
-    - text: "openai/gpt-4o"
-    - vision: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
+    - vision: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-small"
-    - audio: "openai/whisper-1"
+    - audio: "openai/gpt-transcribe"
 ```
 
 #### LLM Settings
@@ -143,7 +143,7 @@ overlord:
     and concisely. You never make up information.
 
   llm:
-    text: "anthropic/claude-sonnet-4-20250514"
+    text: "anthropic/claude-sonnet-4-6"
     settings:
       temperature: 0.3
 
@@ -403,7 +403,7 @@ llm:
     temperature: 0.3
     max_tokens: 2000
   models:
-    - text: "anthropic/claude-sonnet-4-20250514"
+    - text: "anthropic/claude-sonnet-4-6"
 ```
 
 ---

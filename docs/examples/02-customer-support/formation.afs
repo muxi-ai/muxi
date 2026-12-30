@@ -9,7 +9,7 @@ llm:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
       settings:
         temperature: 0.5
         max_tokens: 2000

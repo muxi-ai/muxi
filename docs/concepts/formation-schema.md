@@ -47,7 +47,7 @@ description: "..."            # What this formation does
 # LLM configuration
 llm:
   models:
-    - text: "openai/gpt-4"
+    - text: "openai/gpt-5.4"
   api_keys:
     openai: ${{secrets.OPENAI_API_KEY}}
 
@@ -117,8 +117,8 @@ Optional shell command that runs before any services start. Use it for environme
 ```yaml
 llm:
   models:
-    text: openai/gpt-4           # Text generation model
-    streaming: openai/gpt-4o-mini # Fast streaming model
+    text: openai/gpt-5.4           # Text generation model
+    streaming: openai/gpt-5.4-mini # Fast streaming model
     embedding: openai/text-embedding-3-small
 
   api_keys:
@@ -192,7 +192,7 @@ description: General purpose agent
 system_message: "You are a helpful assistant..."
 
 llm_models:
-  - text: "openai/gpt-4"
+  - text: "openai/gpt-5.4"
     settings:
       temperature: 0.7
 ```
@@ -244,7 +244,7 @@ description: "A valid formation"
 
 llm:
   models:
-    text: openai/gpt-4
+    text: openai/gpt-5.4
 
 agents:
   - assistant
@@ -258,7 +258,7 @@ id: invalid-formation
 description: "Missing schema version"
 
 llm:
-  model: gpt-4  # Wrong field name (should be 'models')
+  model: gpt-5.4  # Wrong field name (should be 'models')
 
 agents: []      # Empty agents array not allowed
 ```
@@ -283,7 +283,7 @@ description: "Single general-purpose assistant"
 
 llm:
   models:
-    - text: "openai/gpt-4"
+    - text: "openai/gpt-5.4"
 
 overlord:
   soul: "You are a helpful assistant."
@@ -314,7 +314,7 @@ description: "Research team with specialized agents"
 
 llm:
   models:
-    - text: "openai/gpt-4"
+    - text: "openai/gpt-5.4"
 
 overlord:
   soul: "You coordinate a research team."
@@ -338,7 +338,7 @@ description: "AI assistant with code tools"
 
 llm:
   models:
-    - text: "openai/gpt-4"
+    - text: "openai/gpt-5.4"
 
 agents:
   - developer

@@ -24,7 +24,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 overlord:
   response:
@@ -58,7 +58,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 overlord:
   response:
@@ -114,7 +114,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-large"
 
 memory:
@@ -168,7 +168,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 overlord:
   workflow:
@@ -254,7 +254,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 overlord:
   workflow:
@@ -323,7 +323,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 agents:
   - responder
@@ -389,7 +389,7 @@ llm:
     temperature: 0.7
     max_tokens: 4096
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-large"
 
 agents:

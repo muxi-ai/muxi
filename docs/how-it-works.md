@@ -229,7 +229,7 @@ id: my-assistant
 
 llm:
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 memory:
   persistent:

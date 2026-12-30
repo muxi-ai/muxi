@@ -21,7 +21,7 @@ name: support-agent
 agents:
   support:
     soul: "Helpful customer support specialist"
-    provider: openai/gpt-4o
+    provider: openai/gpt-5.4
     tools: [search, ticket-system]
     knowledge: ./docs/
 ```
@@ -268,7 +268,7 @@ You define agents with specialties; the Overlord figures out who handles what.
 
 All of them. MUXI is **LLM-agnostic**:
 
-- OpenAI (GPT-4o, GPT-4, etc.)
+- OpenAI (GPT-5.4, GPT-5.4 mini, etc.)
 - Anthropic (Claude 3.5, Claude 3, etc.)
 - Google (Gemini)
 - Ollama (local models)

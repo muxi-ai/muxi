@@ -97,7 +97,7 @@ Information available for retrieval and reference. In MUXI, the Knowledge system
 ## L
 
 ### LLM (Large Language Model)
-AI models trained on vast text corpora to understand and generate human language. Examples: GPT-4, Claude, Llama. MUXI orchestrates multiple LLMs through OneLLM, allowing different models for different tasks.
+AI models trained on vast text corpora to understand and generate human language. Examples: GPT-5.4, Claude, Llama. MUXI orchestrates multiple LLMs through OneLLM, allowing different models for different tasks.
 
 
 ## M

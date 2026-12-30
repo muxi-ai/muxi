@@ -312,8 +312,8 @@ memory:
       ambiguity_margin: 0.05
       t3_signal_score: 5
       models:
-        t2: openai/gpt-4o-mini
-        t3: openai/gpt-4o      # optional frontier model for high-signal items
+        t2: openai/gpt-5.4-mini
+        t3: openai/gpt-5.4      # optional frontier model for high-signal items
       budget:
         t2_items_per_job: 100  # capped items are demoted, not dropped
         t3_items_per_job: 10

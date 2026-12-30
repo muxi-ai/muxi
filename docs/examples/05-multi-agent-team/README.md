@@ -189,7 +189,7 @@ description: Expert at gathering information
 system_message: Expert at gathering information...
 
 llm_models:
-  - text: "openai/gpt-4-turbo"  # Faster for research
+  - text: "openai/gpt-5.4-mini"  # Faster for research
 ```
 
 ```yaml
@@ -202,7 +202,7 @@ description: Data analyst who identifies patterns
 system_message: Data analyst who identifies patterns...
 
 llm_models:
-  - text: "openai/gpt-4o"  # Best reasoning
+  - text: "openai/gpt-5.4"  # Best reasoning
 ```
 
 ```yaml
@@ -215,7 +215,7 @@ description: Professional writer
 system_message: Professional writer who creates reports...
 
 llm_models:
-  - text: "openai/gpt-4"  # Best writing quality
+  - text: "openai/gpt-5.4"  # Best writing quality
 ```
 
 ### Workflow Settings
@@ -361,7 +361,7 @@ overlord:
 With faster model in `agents/researcher.afs`:
 ```yaml
 llm_models:
-  - text: "openai/gpt-4-turbo"  # Faster model
+  - text: "openai/gpt-5.4-mini"  # Faster model
 ```
 
 ### Reduce Costs
@@ -369,7 +369,7 @@ llm_models:
 Use cheaper model in `agents/researcher.afs`:
 ```yaml
 llm_models:
-  - text: "openai/gpt-3.5-turbo"  # Cheaper model
+  - text: "openai/gpt-5.4-mini"  # Cheaper model
 ```
 
 ```yaml

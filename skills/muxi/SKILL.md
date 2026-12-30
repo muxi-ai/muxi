@@ -181,7 +181,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 agents:
   - assistant              # Explicitly declare agents from agents/ directory
@@ -223,11 +223,11 @@ llm:
     temperature: 0.7
     max_tokens: 4096
   models:
-    - text: "openai/gpt-4o"          # Text generation
+    - text: "openai/gpt-5.4"          # Text generation
     - embedding: "openai/text-embedding-3-large"  # Vector embeddings
-    - vision: "openai/gpt-4o"        # Image understanding
-    - audio: "openai/whisper-1"       # Speech-to-text
-    - streaming: "openai/gpt-4o-mini" # Fast streaming
+    - vision: "openai/gpt-5.4"        # Image understanding
+    - audio: "openai/gpt-transcribe"  # Speech-to-text
+    - streaming: "openai/gpt-5.4-mini" # Fast streaming
 ```
 
 Providers: `openai/{model}`, `anthropic/{model}`, `google/{model}`, `ollama/{model}`
@@ -241,7 +241,7 @@ overlord:
     # `base` handles routing/task management; `synthesis` (optional) handles the final reply.
     # If `synthesis` is omitted, `base` is used for both stages.
     base:
-      model: "openai/gpt-4o-mini"
+      model: "openai/gpt-5.4-mini"
       settings: { temperature: 0.2 }
     synthesis:                          # optional
       model: "anthropic/claude-haiku-4-5"
@@ -314,7 +314,7 @@ specialization:
 
 # Override formation LLM (highest priority)
 llm_models:
-  - text: "anthropic/claude-sonnet-4-20250514"
+  - text: "anthropic/claude-sonnet-4-6"
     settings: { temperature: 0.3 }
 
 # Agent-specific tools: string refs for formation-level MCPs, inline dicts for private

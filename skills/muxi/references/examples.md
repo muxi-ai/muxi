@@ -15,7 +15,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
       settings:
         temperature: 0.7
         max_tokens: 1000
@@ -56,7 +56,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
     - embedding: "openai/text-embedding-3-large"
 
 overlord:
@@ -115,7 +115,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
       settings:
         temperature: 0.7
         max_tokens: 4096
@@ -159,7 +159,7 @@ system_message: |
   Always provide URLs and cite your sources.
 
 llm_models:
-  - text: "openai/gpt-4o-mini"
+  - text: "openai/gpt-5.4-mini"
     settings:
       temperature: 0.5
 ```
@@ -207,7 +207,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
 
 overlord:
   soul: You are a senior software engineer who reviews code thoroughly.
@@ -268,7 +268,7 @@ llm:
   api_keys:
     openai: "${{ secrets.OPENAI_API_KEY }}"
   models:
-    - text: "openai/gpt-4o"
+    - text: "openai/gpt-5.4"
       settings:
         temperature: 0.7
         max_tokens: 4096
@@ -313,7 +313,7 @@ system_message: |
   You are an expert researcher.
   Always provide URLs and cite your sources.
 llm_models:
-  - text: "openai/gpt-4o-mini"
+  - text: "openai/gpt-5.4-mini"
     settings:
       temperature: 0.5
 ```

@@ -217,7 +217,7 @@ Give the Overlord different models for planning vs execution:
 ```yaml
 overlord:
   llm:
-    text: "anthropic/claude-sonnet-4-20250514"  # For planning/reasoning
+    text: "anthropic/claude-sonnet-4-6"  # For planning/reasoning
 ```
 
 ## Learn More
